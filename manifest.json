@@ -1,0 +1,313 @@
+{
+  "repo": "madityaanjasmara17-boop/minimax-h3-4gb-fitq-models",
+  "release_tag": "v1.0.0",
+  "chunk_size_bytes": 1887436800,
+  "total_bytes": 57382380268,
+  "total_binary_assets": 36,
+  "files": {
+    "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors": {
+      "id": "dit-4step-compact",
+      "filename": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors",
+      "target_subdir": "diffusion_models",
+      "source_repo": "IHaBiS/MiniMax-H3-FITQ",
+      "source_path": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors",
+      "size": 11793296968,
+      "sha256": "cb4bd3d98990789386db6383724152e98f5ae7490572a82e809c722af0db6d87",
+      "parts": [
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors.part000",
+          "size": 1887436800,
+          "sha256": "524e6275a230bcb086b74ddcb4be33c024e93b0b2ea3912baf683a996e65e1d8",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors.part000"
+        },
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors.part001",
+          "size": 1887436800,
+          "sha256": "30145d841bf0531224a76b1515f62fd3aec6976c4570e1c9279a8349cb2c7546",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors.part001"
+        },
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors.part002",
+          "size": 1887436800,
+          "sha256": "54e558f1283a95aa52e519fd74883784f0452b5a91cab05e6d2222a652018920",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors.part002"
+        },
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors.part003",
+          "size": 1887436800,
+          "sha256": "16860259ecea48846aa710eb899ddda597bb11566638397e343ac76af18bd496",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors.part003"
+        },
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors.part004",
+          "size": 1887436800,
+          "sha256": "88b1a0dbf96b101c0aff53679953a698998649800e7dbbe06dc9d5927a5e459f",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors.part004"
+        },
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors.part005",
+          "size": 1887436800,
+          "sha256": "95069195f702ef95c0437d93a21c1572b6e60e1189088780ef8744bc21fe47a6",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors.part005"
+        },
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors.part006",
+          "size": 468676168,
+          "sha256": "28a707c36e6de791f05c24c8323f53716ea9d504fd5c8229683177adc09cff48",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors.part006"
+        }
+      ]
+    },
+    "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-ultra-gptaq.safetensors": {
+      "id": "dit-4step-ultra",
+      "filename": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-ultra-gptaq.safetensors",
+      "target_subdir": "diffusion_models",
+      "source_repo": "IHaBiS/MiniMax-H3-FITQ",
+      "source_path": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-ultra-gptaq.safetensors",
+      "size": 9943609192,
+      "sha256": "a12fb6e0099077b645e1bbbbf0785832af0fdc38e97e0d90f3f361e968f5863d",
+      "parts": [
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-ultra-gptaq.safetensors.part000",
+          "size": 1887436800,
+          "sha256": "5c6ddce7baebdd8d8c27d78c27152fe929081d96fe94bdab94a9d637b3487f07",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-ultra-gptaq.safetensors.part000"
+        },
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-ultra-gptaq.safetensors.part001",
+          "size": 1887436800,
+          "sha256": "f8090b2734246c42a685cc431a1f3e602484f3afe3a9fafe76b31a0a53b6e1ae",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-ultra-gptaq.safetensors.part001"
+        },
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-ultra-gptaq.safetensors.part002",
+          "size": 1887436800,
+          "sha256": "1b2b98cf7602988fc842e4ec299329618a2b7ce38b7830861a14ca2871894911",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-ultra-gptaq.safetensors.part002"
+        },
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-ultra-gptaq.safetensors.part003",
+          "size": 1887436800,
+          "sha256": "f12e88bd710195dac2d6ac2811244beeaacba75666971316c0a8d68089b49c59",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-ultra-gptaq.safetensors.part003"
+        },
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-ultra-gptaq.safetensors.part004",
+          "size": 1887436800,
+          "sha256": "d53633817f329af6b7a4e586ab740225d9c8d5ba59ef695c7ceff34f5ba46b32",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-ultra-gptaq.safetensors.part004"
+        },
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-ultra-gptaq.safetensors.part005",
+          "size": 506425192,
+          "sha256": "99091a0fcf1774c7a589008eb61cec01627bf4dcfcc34398d0f76e1ede8efa65",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-ultra-gptaq.safetensors.part005"
+        }
+      ]
+    },
+    "minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors": {
+      "id": "dit-2step-compact",
+      "filename": "minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors",
+      "target_subdir": "diffusion_models",
+      "source_repo": "IHaBiS/MiniMax-H3-FITQ",
+      "source_path": "minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors",
+      "size": 11793296968,
+      "sha256": "8c2b8050e3585b36cf82ac3e8fdb6e84be1b1654c98408080673d3a4b9aa9f14",
+      "parts": [
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors.part000",
+          "size": 1887436800,
+          "sha256": "5a5990ce95d073c75532805738193c06767cd013a901acd2c2240f8baf7dc701",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors.part000"
+        },
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors.part001",
+          "size": 1887436800,
+          "sha256": "1ec0a040c5a7bf6328af52bc2b93322032a01f6aaefe5ef429e9148e83c3aa57",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors.part001"
+        },
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors.part002",
+          "size": 1887436800,
+          "sha256": "b1c8607a8ef153dee866daf8e34e74a8b1033e660e57ef4c1f88cc29bfef6a98",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors.part002"
+        },
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors.part003",
+          "size": 1887436800,
+          "sha256": "69aec0ca4bf0b0224934f053eeaaec09aa4acdfb25027c4a7d1c720fa01d2172",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors.part003"
+        },
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors.part004",
+          "size": 1887436800,
+          "sha256": "fbd06a64c5b0e81a81716ea60d77861972e0b737c87a487072c51c2b8d1275ad",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors.part004"
+        },
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors.part005",
+          "size": 1887436800,
+          "sha256": "60ffe7123bbb5da67b97ea4fbfd5ce861af3d2951d79bfdd1cd06651eb4821a1",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors.part005"
+        },
+        {
+          "name": "minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors.part006",
+          "size": 468676168,
+          "sha256": "c8d206d86d770aa860ac6c4d37537bbf6b8c15b032873150666580d4f2efd05a",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors.part006"
+        }
+      ]
+    },
+    "qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors": {
+      "id": "text-encoder-qwen3vl",
+      "filename": "qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors",
+      "target_subdir": "text_encoders",
+      "source_repo": "IHaBiS/MiniMax-H3-FITQ",
+      "source_path": "text_encoders/qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors",
+      "size": 15228009128,
+      "sha256": "92d6e5c6194ee448940b0a9e0998bbfa5c15af05fe207347a2b66ee515312d37",
+      "parts": [
+        {
+          "name": "qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors.part000",
+          "size": 1887436800,
+          "sha256": "dcfb728390655f098fd4da9fc1e04d47fd566d9831d3dd1896ebc7579d1b7a8d",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors.part000"
+        },
+        {
+          "name": "qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors.part001",
+          "size": 1887436800,
+          "sha256": "5883656c05071648ccc2531418f98c45ccddd661667fe6668798e59dcb8ab7c7",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors.part001"
+        },
+        {
+          "name": "qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors.part002",
+          "size": 1887436800,
+          "sha256": "aa09d886cd795db4bc231e77dd431319addbbec4bc91f76e88515c33c814806c",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors.part002"
+        },
+        {
+          "name": "qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors.part003",
+          "size": 1887436800,
+          "sha256": "904658ac12541a49e761ce140e329b1531005e2fe0715ab476bf5f43baa7d9d5",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors.part003"
+        },
+        {
+          "name": "qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors.part004",
+          "size": 1887436800,
+          "sha256": "0615bfa3efc427c115f93400ec395aaeac2e3d976238800139583437d6c74174",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors.part004"
+        },
+        {
+          "name": "qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors.part005",
+          "size": 1887436800,
+          "sha256": "fa8a3868f1e23a28ec553ecdfcde1eb5c08fd3af4641feafa5dbf803321b7f66",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors.part005"
+        },
+        {
+          "name": "qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors.part006",
+          "size": 1887436800,
+          "sha256": "33e2d19618c4f7f0a32a129248cbf6c01134db5dd7a7688f7e0deb1e87b1f920",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors.part006"
+        },
+        {
+          "name": "qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors.part007",
+          "size": 1887436800,
+          "sha256": "e4d66170c3b85f71ab3118aec4ec0f925403f0e51dc1d6328530eb5fa105ac25",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors.part007"
+        },
+        {
+          "name": "qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors.part008",
+          "size": 128514728,
+          "sha256": "fa9ba93faa545b65cc9f8af7a6755ce5d731853802bf377d77b436d2ac6bd0ff",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors.part008"
+        }
+      ]
+    },
+    "minimax_h3_video_vae_int8_convrot.safetensors": {
+      "id": "video-vae-int8",
+      "filename": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "target_subdir": "vae",
+      "source_repo": "Comfy-Org/MiniMax-H3",
+      "source_path": "vae/minimax_h3_video_vae_int8_convrot.safetensors",
+      "size": 2811065184,
+      "sha256": "52a2c8c73583c86e4f41cdcce3a6ad0ea562987bc0bf3d60a0cef5f5c8e60c0e",
+      "parts": [
+        {
+          "name": "minimax_h3_video_vae_int8_convrot.safetensors.part000",
+          "size": 1887436800,
+          "sha256": "8ee422e806986e70cd7760693b8d65ec2c8aae1e3375f6c81ffdc79768555488",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_video_vae_int8_convrot.safetensors.part000"
+        },
+        {
+          "name": "minimax_h3_video_vae_int8_convrot.safetensors.part001",
+          "size": 923628384,
+          "sha256": "e30c829687a862ee41c3af524e508b263cb9cc9e78e67813de6844892ab2e37f",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_video_vae_int8_convrot.safetensors.part001"
+        }
+      ]
+    },
+    "minimax_h3_video_vae_fp16.safetensors": {
+      "id": "video-vae-fp16",
+      "filename": "minimax_h3_video_vae_fp16.safetensors",
+      "target_subdir": "vae",
+      "source_repo": "Comfy-Org/MiniMax-H3",
+      "source_path": "vae/minimax_h3_video_vae_fp16.safetensors",
+      "size": 5207808496,
+      "sha256": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+      "parts": [
+        {
+          "name": "minimax_h3_video_vae_fp16.safetensors.part000",
+          "size": 1887436800,
+          "sha256": "45dbc912750fbf27975ed32f51f7f1cc3aa455cbf4f26bad4b78e85fbed188d4",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_video_vae_fp16.safetensors.part000"
+        },
+        {
+          "name": "minimax_h3_video_vae_fp16.safetensors.part001",
+          "size": 1887436800,
+          "sha256": "7657079b8a1b7cfbfb4d9ada64771878713c39824f91c94bd6792bef00e25abc",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_video_vae_fp16.safetensors.part001"
+        },
+        {
+          "name": "minimax_h3_video_vae_fp16.safetensors.part002",
+          "size": 1432934896,
+          "sha256": "c007bb5ab6fc4cd2b4a2bc95d1d7ec547642214c5d6aa7aded747a4eb01aa91b",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_video_vae_fp16.safetensors.part002"
+        }
+      ]
+    },
+    "minimax_h3_audio_vae_fp32.safetensors": {
+      "id": "audio-vae-fp32",
+      "filename": "minimax_h3_audio_vae_fp32.safetensors",
+      "target_subdir": "vae",
+      "source_repo": "Comfy-Org/MiniMax-H3",
+      "source_path": "vae/minimax_h3_audio_vae_fp32.safetensors",
+      "size": 605254808,
+      "sha256": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+      "parts": [
+        {
+          "name": "minimax_h3_audio_vae_fp32.safetensors",
+          "size": 605254808,
+          "sha256": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/minimax_h3_audio_vae_fp32.safetensors"
+        }
+      ]
+    },
+    "01_INT8-ConvRot_frame.webp": {
+      "id": "sample-start-image",
+      "filename": "01_INT8-ConvRot_frame.webp",
+      "target_subdir": "samples",
+      "source_repo": "IHaBiS/MiniMax-H3-FITQ",
+      "source_path": "benchmarks/fl2va_rtx-3060-ti/samples/01_INT8-ConvRot_frame.webp",
+      "size": 39524,
+      "sha256": "67b46c0ef3c177412d08c0bf1c4233f30ba6d7333a0f70335a905bcfea0e46ff",
+      "parts": [
+        {
+          "name": "01_INT8-ConvRot_frame.webp",
+          "size": 39524,
+          "sha256": "67b46c0ef3c177412d08c0bf1c4233f30ba6d7333a0f70335a905bcfea0e46ff",
+          "download_url": "https://github.com/madityaanjasmara17-boop/minimax-h3-4gb-fitq-models/releases/download/v1.0.0/01_INT8-ConvRot_frame.webp"
+        }
+      ]
+    }
+  }
+}
