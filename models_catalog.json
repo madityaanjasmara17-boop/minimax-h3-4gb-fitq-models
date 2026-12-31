@@ -1,0 +1,86 @@
+{
+  "release_tag": "v1.0.0",
+  "chunk_size_bytes": 1887436800,
+  "files": [
+    {
+      "id": "dit-4step-compact",
+      "filename": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors",
+      "target_subdir": "diffusion_models",
+      "source_repo": "IHaBiS/MiniMax-H3-FITQ",
+      "source_path": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-compact-gptaq.safetensors",
+      "expected_size": 11793296968,
+      "expected_sha256": "cb4bd3d98990789386db6383724152e98f5ae7490572a82e809c722af0db6d87",
+      "required_default": true
+    },
+    {
+      "id": "dit-4step-ultra",
+      "filename": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-ultra-gptaq.safetensors",
+      "target_subdir": "diffusion_models",
+      "source_repo": "IHaBiS/MiniMax-H3-FITQ",
+      "source_path": "minimax_h3_fl2va_pruned_pi_h3_1_5_4step_adapter-fitq-ultra-gptaq.safetensors",
+      "expected_size": 9943609192,
+      "expected_sha256": "a12fb6e0099077b645e1bbbbf0785832af0fdc38e97e0d90f3f361e968f5863d",
+      "required_default": false
+    },
+    {
+      "id": "dit-2step-compact",
+      "filename": "minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors",
+      "target_subdir": "diffusion_models",
+      "source_repo": "IHaBiS/MiniMax-H3-FITQ",
+      "source_path": "minimax_h3_fl2va_pruned_pi_h3_1_5_2step_adapter-fitq-compact-gptaq.safetensors",
+      "expected_size": 11793296968,
+      "expected_sha256": "8c2b8050e3585b36cf82ac3e8fdb6e84be1b1654c98408080673d3a4b9aa9f14",
+      "required_default": false
+    },
+    {
+      "id": "text-encoder-qwen3vl",
+      "filename": "qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors",
+      "target_subdir": "text_encoders",
+      "source_repo": "IHaBiS/MiniMax-H3-FITQ",
+      "source_path": "text_encoders/qwen3vl_32b_minimax_h3-fitq-compact-gptaq.safetensors",
+      "expected_size": 15228009128,
+      "expected_sha256": "92d6e5c6194ee448940b0a9e0998bbfa5c15af05fe207347a2b66ee515312d37",
+      "required_default": true
+    },
+    {
+      "id": "video-vae-int8",
+      "filename": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "target_subdir": "vae",
+      "source_repo": "Comfy-Org/MiniMax-H3",
+      "source_path": "vae/minimax_h3_video_vae_int8_convrot.safetensors",
+      "expected_size": 2811065184,
+      "expected_sha256": "52a2c8c73583c86e4f41cdcce3a6ad0ea562987bc0bf3d60a0cef5f5c8e60c0e",
+      "required_default": true
+    },
+    {
+      "id": "video-vae-fp16",
+      "filename": "minimax_h3_video_vae_fp16.safetensors",
+      "target_subdir": "vae",
+      "source_repo": "Comfy-Org/MiniMax-H3",
+      "source_path": "vae/minimax_h3_video_vae_fp16.safetensors",
+      "expected_size": 5207808496,
+      "expected_sha256": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+      "required_default": false
+    },
+    {
+      "id": "audio-vae-fp32",
+      "filename": "minimax_h3_audio_vae_fp32.safetensors",
+      "target_subdir": "vae",
+      "source_repo": "Comfy-Org/MiniMax-H3",
+      "source_path": "vae/minimax_h3_audio_vae_fp32.safetensors",
+      "expected_size": 605254808,
+      "expected_sha256": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+      "required_default": true
+    },
+    {
+      "id": "sample-start-image",
+      "filename": "01_INT8-ConvRot_frame.webp",
+      "target_subdir": "samples",
+      "source_repo": "IHaBiS/MiniMax-H3-FITQ",
+      "source_path": "benchmarks/fl2va_rtx-3060-ti/samples/01_INT8-ConvRot_frame.webp",
+      "expected_size": 39524,
+      "expected_sha256": "",
+      "required_default": true
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+name: Mirror MiniMax-H3 FITQ Models to GitHub Releases
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "models_catalog.json"
+      - "scripts/**"
+      - ".github/workflows/mirror-models.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  prepare-release:
+    runs-on: ubuntu-latest
+    outputs:
+      release_id: ${{ steps.rel.outputs.release_id }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ensure release v1.0.0 exists
+        id: rel
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, requests
+          repo = os.environ["GITHUB_REPOSITORY"]
+          tok = os.environ["GITHUB_TOKEN"]
+          tag = "v1.0.0"
+          h = {"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"}
+          r = requests.get(f"https://api.github.com/repos/{repo}/releases/tags/{tag}", headers=h, timeout=60)
+          if r.status_code == 200:
+              rel = r.json()
+          else:
+              r2 = requests.post(
+                  f"https://api.github.com/repos/{repo}/releases",
+                  headers=h,
+                  json={
+                      "tag_name": tag,
+                      "name": "MiniMax-H3 4GB FITQ Models (v1.0.0)",
+                      "body": "Self-hosted GitHub Releases mirror of MiniMax-H3 4GB FITQ DiT checkpoints, Qwen3-VL 32B text encoder, Video/Audio VAEs, and test sample image (1.8 GiB verified chunks).",
+                      "draft": False,
+                      "prerelease": False,
+                  },
+                  timeout=60,
+              )
+              r2.raise_for_status()
+              rel = r2.json()
+          print("Release ID:", rel["id"], rel["html_url"])
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write(f"release_id={rel['id']}\n")
+          PY
+
+  mirror:
+    needs: prepare-release
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        file_id:
+          - dit-4step-compact
+          - dit-4step-ultra
+          - dit-2step-compact
+          - text-encoder-qwen3vl
+          - video-vae-int8
+          - video-vae-fp16
+          - audio-vae-fp32
+          - sample-start-image
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install requests
+        run: python3 -m pip install -q requests
+      - name: Mirror ${{ matrix.file_id }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/mirror_one.py \
+            --catalog models_catalog.json \
+            --id "${{ matrix.file_id }}" \
+            --repo "${{ github.repository }}" \
+            --release-id "${{ needs.prepare-release.outputs.release_id }}"
+
+  finalize-manifest:
+    needs: [prepare-release, mirror]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install requests
+        run: python3 -m pip install -q requests
+      - name: Verify all release assets and publish manifest.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/finalize_manifest.py \
+            --catalog models_catalog.json \
+            --repo "${{ github.repository }}" \
+            --release-id "${{ needs.prepare-release.outputs.release_id }}" \
+            --out manifest.json
+      - name: Commit verified manifest.json to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manifest.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update verified manifest.json for Release v1.0.0"
+            git push
+          fi
